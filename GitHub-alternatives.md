@@ -1,0 +1,4 @@
+- [GitLab](https://GitLab.com)
+- [BitBucket](https://BitBucket.org)
+- [Jira](https://www.atlassian.com/software/jira)
+- [Sourcehut](https://sourcehut.org/)
